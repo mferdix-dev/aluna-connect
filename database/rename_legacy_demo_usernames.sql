@@ -2,12 +2,12 @@
 -- Both legacy demo usernames are intentionally merged into the requested username.
 UPDATE `user`
 SET `username` = 'akuncobadisini'
-WHERE `username` IN ('ferdiadit12', 'ferdi123');
+WHERE `username` IN ('akuncobadisini', 'ferdi123');
 
 UPDATE `comment`
 SET `username` = 'akuncobadisini'
-WHERE `username` IN ('ferdiadit12', 'ferdi123');
+WHERE `username` IN ('akuncobadisini', 'ferdi123');
 
 UPDATE `posting`
 SET `username` = 'akuncobadisini'
-WHERE `username` IN ('ferdiadit12', 'ferdi123');
+WHERE `username` IN ('akuncobadisini', 'ferdi123');
