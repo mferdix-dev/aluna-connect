@@ -23,7 +23,7 @@ class DatabaseSeeder extends Seeder
         $usersData = [
             [
                 'name' => 'Muhamad Ferdiansyah',
-                'username' => 'ferdiadit12',
+                'username' => 'akuncobadisini',
                 'email' => 'ferdi@example.com',
                 'password' => $defaultPassword,
                 'role' => 'user',
@@ -109,13 +109,13 @@ class DatabaseSeeder extends Seeder
         // Seed posts
         $postsData = [
             [
-                'username' => 'ferdiadit12',
+                'username' => 'akuncobadisini',
                 'code' => 'HMvnqsPWigjiqWEnJGI5',
                 'content' => 'Postingan Pertama.. Tampilan UI untuk aplikasi musik player Saya... gimana menurut kalian ??',
                 'image' => '5f1fe7a4c8a91.png',
             ],
             [
-                'username' => 'ferdiadit12',
+                'username' => 'akuncobadisini',
                 'code' => 'GeLE4N0C1nznmGCBDbky',
                 'content' => 'Halo Semua.. SELAMAT DATANG DI SOSIAL MEDIA PERTAMA SAYA! Saya harap kalian suka dengan apa yang saya ciptakan saat ini, happy gibah silahkan ramaikann ^_^',
                 'image' => null,
@@ -139,7 +139,7 @@ class DatabaseSeeder extends Seeder
                 'image' => '5f22531a8f601.png',
             ],
             [
-                'username' => 'ferdiadit12',
+                'username' => 'akuncobadisini',
                 'code' => 'D0KTJFlLEAQkl266vE7K',
                 'content' => 'Bladient iOS13 UI Concept & Wallpaper preview',
                 'image' => '5f2301387ae0c.png',
@@ -189,7 +189,7 @@ class DatabaseSeeder extends Seeder
             ],
             [
                 'post_code' => 'bJCV3aqTQx4UfEI2L1h2',
-                'username' => 'ferdiadit12',
+                'username' => 'akuncobadisini',
                 'content' => 'Bagus gambarnya bro haha mantul!',
                 'image' => null,
             ],
@@ -213,33 +213,33 @@ class DatabaseSeeder extends Seeder
             Like::firstOrCreate(['post_id' => $posts['HMvnqsPWigjiqWEnJGI5']->id, 'user_id' => $users['maulalwi']->id]);
         }
         if (isset($posts['GeLE4N0C1nznmGCBDbky'])) {
-            Like::firstOrCreate(['post_id' => $posts['GeLE4N0C1nznmGCBDbky']->id, 'user_id' => $users['ferdiadit12']->id]);
+            Like::firstOrCreate(['post_id' => $posts['GeLE4N0C1nznmGCBDbky']->id, 'user_id' => $users['akuncobadisini']->id]);
             Like::firstOrCreate(['post_id' => $posts['GeLE4N0C1nznmGCBDbky']->id, 'user_id' => $users['deadlyshooter']->id]);
         }
 
         // Seed sample Messages
         Message::create([
             'sender_id' => $users['stevanusidea']->id,
-            'receiver_id' => $users['ferdiadit12']->id,
+            'receiver_id' => $users['akuncobadisini']->id,
             'content' => 'Halo Ferdi! Gimana progres tampilan aplikasi barunya?',
             'is_read' => true,
         ]);
         Message::create([
-            'sender_id' => $users['ferdiadit12']->id,
+            'sender_id' => $users['akuncobadisini']->id,
             'receiver_id' => $users['stevanusidea']->id,
             'content' => 'Halo Vanus! Sudah di-upgrade ke Laravel 13, responsive, dan ada dark mode otomatis!',
             'is_read' => true,
         ]);
         Message::create([
             'sender_id' => $users['stevanusidea']->id,
-            'receiver_id' => $users['ferdiadit12']->id,
+            'receiver_id' => $users['akuncobadisini']->id,
             'content' => 'Mantap banget bro! Keren pol styling Tailwind-nya.',
             'is_read' => false,
         ]);
 
         // Seed sample Notifications
         SocialNotification::create([
-            'user_id' => $users['ferdiadit12']->id,
+            'user_id' => $users['akuncobadisini']->id,
             'actor_id' => $users['stevanusidea']->id,
             'type' => 'like',
             'title' => 'Suka Baru',
@@ -248,7 +248,7 @@ class DatabaseSeeder extends Seeder
             'is_read' => false,
         ]);
         SocialNotification::create([
-            'user_id' => $users['ferdiadit12']->id,
+            'user_id' => $users['akuncobadisini']->id,
             'actor_id' => $users['user123']->id,
             'type' => 'comment',
             'title' => 'Komentar Baru',
@@ -257,7 +257,7 @@ class DatabaseSeeder extends Seeder
             'is_read' => false,
         ]);
         SocialNotification::create([
-            'user_id' => $users['ferdiadit12']->id,
+            'user_id' => $users['akuncobadisini']->id,
             'actor_id' => $users['stevanusidea']->id,
             'type' => 'message',
             'title' => 'Pesan Baru',
