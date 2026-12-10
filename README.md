@@ -57,7 +57,6 @@ Semua akun berikut telah di-seed ke dalam database:
 
 | Tipe Akun | Username | Password | Keterangan |
 |---|---|---|---|
-| **Admin** | `useradmin` | `admin123` | Administrator sistem |
 | **User** | `user123` | `password123` | Akun pengembang / tester |
 
 *(Tersedia tombol satu-klik di halaman login untuk mengisi akun demo secara otomatis)*
